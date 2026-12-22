@@ -29,7 +29,7 @@ cd Lab2
 python tester.py
 ```
 
-Check that the archive has not rotted — every lab file parses and the index app's labels match the labs:
+Check that the archive has not rotted (every lab file parses and the index app's labels match the labs):
 
 ```bash
 python scripts/check_archive.py
